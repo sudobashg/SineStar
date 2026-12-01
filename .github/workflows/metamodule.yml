@@ -1,1 +1,49 @@
+# Builds the MetaModule plugin (.mmplugin) in the cloud, so you don't need the
+# ARM toolchain on your own machine. Run it from the repo's Actions tab
+# ("Run workflow"), then download the .mmplugin from the run's Artifacts.
+name: Build MetaModule plugin
 
+on:
+  workflow_dispatch:
+    inputs:
+      sdk_ref:
+        description: 'MetaModule SDK tag/branch (match your MetaModule firmware, e.g. api-v2.4.0)'
+        required: true
+        default: 'api-v2.4.0'
+  push:
+    tags: ['v*']
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Install Arm GNU Toolchain 12.3
+        uses: carlosperate/arm-none-eabi-gcc-action@v1
+        with:
+          release: '12.3.Rel1'
+
+      - name: Install ninja
+        run: sudo apt-get update && sudo apt-get install -y ninja-build
+
+      - name: Checkout plugin
+        uses: actions/checkout@v4
+
+      - name: Checkout MetaModule SDK
+        run: |
+          git clone --recursive --depth 1 --branch "${{ inputs.sdk_ref || 'api-v2.4.0' }}" \
+            https://github.com/4ms/metamodule-plugin-sdk metamodule-plugin-sdk
+
+      - name: Build
+        run: |
+          VERSION=$(jq -r .version plugin.json)
+          cmake -S metamodule -B build -G Ninja \
+            -DMETAMODULE_SDK_DIR=$GITHUB_WORKSPACE/metamodule-plugin-sdk \
+            -DINSTALL_DIR=$GITHUB_WORKSPACE/out
+          cmake --build build
+          mv out/SineStar.mmplugin out/SineStar-v${VERSION}.mmplugin
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: SineStar-mmplugin
+          path: out/*.mmplugin
