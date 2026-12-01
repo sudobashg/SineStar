@@ -1,0 +1,18 @@
+{
+  "MetaModuleBrandName": "Sine Star",
+  "MetaModulePluginMaintainer": "Pete Croissant",
+  "MetaModuleDescription": "Swarm: a 4-voice paraphonic supersaw/supersquare oscillator with hard-sync shift and stereo spread.",
+  "MetaModuleIncludedModules": [
+    {
+      "slug": "Swarm",
+      "name": "Swarm",
+      "groups": {
+        "Tune": ["Coarse tune", "Fine tune", "Quantise"],
+        "CV amounts": ["Shape CV amount", "Spread CV amount", "Shift CV amount"],
+        "CV inputs": ["Shape CV", "Spread CV", "Shift CV"],
+        "Voices": ["V/oct 1", "V/oct 2", "V/oct 3", "V/oct 4"]
+      },
+      "order": ["Shape", "Spread", "Shift", "Width", "Density", "Tune", "Voices", "CV amounts", "CV inputs", "Left", "Right"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "SineStar",
+  "name": "Sine Star",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Sine Star",
+  "author": "Pete Croissant",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Swarm",
+      "name": "Swarm",
+      "description": "4-voice paraphonic supersaw/supersquare oscillator with hard-sync shift and stereo spread",
+      "tags": ["VCO", "Polyphonic", "Stereo", "Digital"]
+    }
+  ]
+}
