@@ -1,0 +1,10 @@
+build/
+dist/
+plugin.so
+plugin.dll
+plugin.dylib
+metamodule/build/
+metamodule/metamodule-plugins/
+metamodule-plugin-sdk/
+test/render
+test/out/
