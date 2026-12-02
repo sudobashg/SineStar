@@ -12,7 +12,7 @@ endif()
 
 include(${METAMODULE_SDK_DIR}/plugin.cmake)
 
-project(SineStar VERSION 2.0.0 DESCRIPTION "Sine Star for MetaModule" LANGUAGES C CXX ASM)
+project(SineStar VERSION 2.2.0 DESCRIPTION "Sine Star for MetaModule" LANGUAGES C CXX ASM)
 
 add_library(SineStar STATIC)
 
@@ -20,7 +20,8 @@ set(SOURCE_DIR ${CMAKE_CURRENT_LIST_DIR}/..)
 
 target_sources(SineStar PRIVATE
 	${SOURCE_DIR}/src/plugin.cpp
-	${SOURCE_DIR}/src/Swarm.cpp)
+	${SOURCE_DIR}/src/Swarm.cpp
+	${SOURCE_DIR}/src/Quartet.cpp)
 
 target_include_directories(SineStar PRIVATE ${SOURCE_DIR}/src)
 target_compile_options(SineStar PRIVATE -O3 -ffast-math)

@@ -1,7 +1,7 @@
 {
   "slug": "SineStar",
   "name": "Sine Star",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "license": "GPL-3.0-or-later",
   "brand": "Sine Star",
   "author": "Pete Croissant",
@@ -17,7 +17,23 @@
       "slug": "Swarm",
       "name": "Swarm",
       "description": "4-voice paraphonic supersaw/supersquare oscillator with hard-sync shift and stereo spread",
-      "tags": ["VCO", "Polyphonic", "Stereo", "Digital"]
+      "tags": [
+        "VCO",
+        "Polyphonic",
+        "Stereo",
+        "Digital"
+      ]
+    },
+    {
+      "slug": "Quartet",
+      "name": "Quartet",
+      "description": "4-oscillator paraphonic arpeggiator voice with chained hard sync, after the Moog Matriarch",
+      "tags": [
+        "VCO",
+        "Arpeggiator",
+        "Polyphonic",
+        "Digital"
+      ]
     }
   ]
 }

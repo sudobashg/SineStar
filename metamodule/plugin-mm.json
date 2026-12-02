@@ -1,18 +1,114 @@
 {
   "MetaModuleBrandName": "Sine Star",
   "MetaModulePluginMaintainer": "Pete Croissant",
-  "MetaModuleDescription": "Swarm: a 4-voice paraphonic supersaw/supersquare oscillator with hard-sync shift and stereo spread.",
+  "MetaModuleDescription": "Swarm: 4-voice supersaw oscillator with hard-sync shift. Quartet: Matriarch-style 4-oscillator paraphonic arpeggiator voice.",
   "MetaModuleIncludedModules": [
     {
       "slug": "Swarm",
       "name": "Swarm",
       "groups": {
-        "Tune": ["Coarse tune", "Fine tune", "Quantise"],
-        "CV amounts": ["Shape CV amount", "Spread CV amount", "Shift CV amount"],
-        "CV inputs": ["Shape CV", "Spread CV", "Shift CV"],
-        "Voices": ["V/oct 1", "V/oct 2", "V/oct 3", "V/oct 4"]
+        "Tune": [
+          "Coarse tune",
+          "Fine tune",
+          "Quantise"
+        ],
+        "CV amounts": [
+          "Shape CV amount",
+          "Spread CV amount",
+          "Shift CV amount"
+        ],
+        "CV inputs": [
+          "Shape CV",
+          "Spread CV",
+          "Shift CV"
+        ],
+        "Voices": [
+          "V/oct 1",
+          "V/oct 2",
+          "V/oct 3",
+          "V/oct 4"
+        ]
       },
-      "order": ["Shape", "Spread", "Shift", "Width", "Density", "Tune", "Voices", "CV amounts", "CV inputs", "Left", "Right"]
+      "order": [
+        "Shape",
+        "Spread",
+        "Shift",
+        "Width",
+        "Density",
+        "Tune",
+        "Voices",
+        "CV amounts",
+        "CV inputs",
+        "Left",
+        "Right"
+      ]
+    },
+    {
+      "slug": "Quartet",
+      "name": "Quartet",
+      "groups": {
+        "Osc 1": [
+          "Osc 1 octave",
+          "Osc 1 tune",
+          "Osc 1 wave",
+          "Osc 1 level"
+        ],
+        "Osc 2": [
+          "Osc 2 octave",
+          "Osc 2 tune",
+          "Osc 2 wave",
+          "Osc 2 level",
+          "Osc 2 sync to osc 1"
+        ],
+        "Osc 3": [
+          "Osc 3 octave",
+          "Osc 3 tune",
+          "Osc 3 wave",
+          "Osc 3 level",
+          "Osc 3 sync to osc 2"
+        ],
+        "Osc 4": [
+          "Osc 4 octave",
+          "Osc 4 tune",
+          "Osc 4 wave",
+          "Osc 4 level",
+          "Osc 4 sync to osc 3"
+        ],
+        "Osc outs": [
+          "Osc 1 out",
+          "Osc 2 out",
+          "Osc 3 out",
+          "Osc 4 out"
+        ],
+        "Arpeggiator": [
+          "Arp",
+          "Arp rate",
+          "Arp pattern",
+          "Arp octaves",
+          "Arp gate length",
+          "Latch"
+        ]
+      },
+      "order": [
+        "Voice mode",
+        "Para unison",
+        "Mix gate release",
+        "Glide",
+        "Arpeggiator",
+        "Osc 1",
+        "Osc 2",
+        "Osc 3",
+        "Osc 4",
+        "V/oct A",
+        "Gate A",
+        "V/oct B",
+        "Gate B",
+        "Clock",
+        "Mix",
+        "Gate",
+        "Pitch",
+        "Osc outs"
+      ]
     }
   ]
 }
